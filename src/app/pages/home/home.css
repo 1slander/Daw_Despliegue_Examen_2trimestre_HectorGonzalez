@@ -1,0 +1,12 @@
+ul {
+  margin: 1em;
+  list-style: none;
+}
+
+li {
+  border: 1px solid red;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #fff;
+}

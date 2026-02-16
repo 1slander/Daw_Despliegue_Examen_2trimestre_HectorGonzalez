@@ -1,0 +1,35 @@
+header {
+  background-color: red;
+  padding: 1em 1.2em;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+h1 {
+  color: white;
+}
+
+a {
+  color: red;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+nav {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  color: white;
+  background-color: red;
+  padding: 0.5em 0.85em;
+}
+
+.activo {
+  color: red;
+  font-weight: 700;
+  background-color: white;
+}

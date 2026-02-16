@@ -1,0 +1,38 @@
+<div class="form">
+  <h2>{{ 'Nueva serie' }}</h2>
+
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <input type="text" formControlName="title" placeholder="Title" />
+
+    @if (form.get('title')?.touched && form.get('title')?.invalid) {
+      @if (form.get('title')?.errors?.['required']) {
+        <p>Title is required</p>
+      }
+      @if (form.get('title')?.errors?.['minlength']) {
+        <p>Minimum 3 characters</p>
+      }
+    }
+
+    <input type="text" formControlName="channel" placeholder="Channel" />
+
+    @if (form.get('channel')?.touched && form.get('channel')?.invalid) {
+      <p>Channel is required</p>
+    }
+
+    <input type="number" formControlName="rating" placeholder="Rating" />
+
+    @if (form.get('rating')?.touched && form.get('rating')?.invalid) {
+      @if (form.get('rating')?.errors?.['required']) {
+        <p>Rating is required</p>
+      }
+      @if (form.get('rating')?.errors?.['min']) {
+        <p>Minimum is 0</p>
+      }
+      @if (form.get('rating')?.errors?.['max']) {
+        <p>Maximum is 10</p>
+      }
+    }
+
+    <button type="submit">Save</button>
+  </form>
+</div>
